@@ -1,5 +1,9 @@
 # The Easiest Bounty in the World — entry
 
+[![make.fun](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+[![rank](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/myfufufafa/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b-entry/rank.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+[![reward](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/myfufufafa/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b-entry/reward.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+
 Bounty: `u-pad1221-the-easiest-bounty-in-the-world-e131fe1b` ($2,10, 10 paid places,
 entries close 5 Des 2026 21:05 WIB).
 
